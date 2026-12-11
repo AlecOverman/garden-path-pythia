@@ -1,0 +1,65 @@
+item_id,frame_id,verb,verb_bias,has_that,condition,sentence,prefix,critical_word,spillover_word,garnsey_DO,garnsey_SC,garnsey_that_pref,garnsey_other,bias_score
+1,1,accepted,DO,no,DO-garden-path,The manager accepted the report was flawed.,The manager accepted the report,was,flawed,0.98,0.01,1.0,0.01,0.97
+2,1,accepted,DO,yes,DO-control,The manager accepted that the report was flawed.,The manager accepted that the report,was,flawed,0.98,0.01,1.0,0.01,0.97
+3,1,believed,SC,no,SC-garden-path,The manager believed the report was flawed.,The manager believed the report,was,flawed,0.14,0.5,0.61,0.36,-0.36
+4,1,believed,SC,yes,SC-control,The manager believed that the report was flawed.,The manager believed that the report,was,flawed,0.14,0.5,0.61,0.36,-0.36
+5,2,confirmed,DO,no,DO-garden-path,The official confirmed the mistake was serious.,The official confirmed the mistake,was,serious,0.71,0.25,0.85,0.04,0.46
+6,2,confirmed,DO,yes,DO-control,The official confirmed that the mistake was serious.,The official confirmed that the mistake,was,serious,0.71,0.25,0.85,0.04,0.46
+7,2,admitted,SC,no,SC-garden-path,The official admitted the mistake was serious.,The official admitted the mistake,was,serious,0.09,0.6,0.64,0.3,-0.51
+8,2,admitted,SC,yes,SC-control,The official admitted that the mistake was serious.,The official admitted that the mistake,was,serious,0.09,0.6,0.64,0.3,-0.51
+9,3,discovered,DO,no,DO-garden-path,The engineer discovered the error was costly.,The engineer discovered the error,was,costly,0.69,0.3,0.69,0.01,0.39
+10,3,discovered,DO,yes,DO-control,The engineer discovered that the error was costly.,The engineer discovered that the error,was,costly,0.69,0.3,0.69,0.01,0.39
+11,3,realized,SC,no,SC-garden-path,The engineer realized the error was costly.,The engineer realized the error,was,costly,0.14,0.77,0.6,0.09,-0.63
+12,3,realized,SC,yes,SC-control,The engineer realized that the error was costly.,The engineer realized that the error,was,costly,0.14,0.77,0.6,0.09,-0.63
+13,4,heard,DO,no,DO-garden-path,The detective heard the butler was lying.,The detective heard the butler,was,lying,0.74,0.16,0.82,0.1,0.58
+14,4,heard,DO,yes,DO-control,The detective heard that the butler was lying.,The detective heard that the butler,was,lying,0.74,0.16,0.82,0.1,0.58
+15,4,suspected,SC,no,SC-garden-path,The detective suspected the butler was lying.,The detective suspected the butler,was,lying,0.29,0.68,0.62,0.02,-0.39
+16,4,suspected,SC,yes,SC-control,The detective suspected that the butler was lying.,The detective suspected that the butler,was,lying,0.29,0.68,0.62,0.02,-0.39
+17,5,understood,DO,no,DO-garden-path,The student understood the answer was wrong.,The student understood the answer,was,wrong,0.72,0.09,1.0,0.19,0.63
+18,5,understood,DO,yes,DO-control,The student understood that the answer was wrong.,The student understood that the answer,was,wrong,0.72,0.09,1.0,0.19,0.63
+19,5,figured,SC,no,SC-garden-path,The student figured the answer was wrong.,The student figured the answer,was,wrong,0.08,0.46,0.53,0.46,-0.38
+20,5,figured,SC,yes,SC-control,The student figured that the answer was wrong.,The student figured that the answer,was,wrong,0.08,0.46,0.53,0.46,-0.38
+21,6,established,DO,no,DO-garden-path,The mathematician established the theorem was false.,The mathematician established the theorem,was,false,0.94,0.06,1.0,0.0,0.88
+22,6,established,DO,yes,DO-control,The mathematician established that the theorem was false.,The mathematician established that the theorem,was,false,0.94,0.06,1.0,0.0,0.88
+23,6,proved,SC,no,SC-garden-path,The mathematician proved the theorem was false.,The mathematician proved the theorem,was,false,0.23,0.61,0.6,0.16,-0.38
+24,6,proved,SC,yes,SC-control,The mathematician proved that the theorem was false.,The mathematician proved that the theorem,was,false,0.23,0.61,0.6,0.16,-0.38
+25,7,proposed,DO,no,DO-garden-path,The committee proposed the plan was unrealistic.,The committee proposed the plan,was,unrealistic,0.45,0.18,0.83,0.37,0.27
+26,7,proposed,DO,yes,DO-control,The committee proposed that the plan was unrealistic.,The committee proposed that the plan,was,unrealistic,0.45,0.18,0.83,0.37,0.27
+27,7,suggested,SC,no,SC-garden-path,The committee suggested the plan was unrealistic.,The committee suggested the plan,was,unrealistic,0.18,0.61,0.68,0.1,-0.43
+28,7,suggested,SC,yes,SC-control,The committee suggested that the plan was unrealistic.,The committee suggested that the plan,was,unrealistic,0.18,0.61,0.68,0.1,-0.43
+29,8,emphasized,DO,no,DO-garden-path,The coach emphasized the weakness was obvious.,The coach emphasized the weakness,was,obvious,0.75,0.19,0.68,0.06,0.56
+30,8,emphasized,DO,yes,DO-control,The coach emphasized that the weakness was obvious.,The coach emphasized that the weakness,was,obvious,0.75,0.19,0.68,0.06,0.56
+31,8,indicated,SC,no,SC-garden-path,The coach indicated the weakness was obvious.,The coach indicated the weakness,was,obvious,0.21,0.7,0.69,0.08,-0.49
+32,8,indicated,SC,yes,SC-control,The coach indicated that the weakness was obvious.,The coach indicated that the weakness,was,obvious,0.21,0.7,0.69,0.08,-0.49
+33,9,maintained,DO,no,DO-garden-path,The owner maintained the property was valuable.,The owner maintained the property,was,valuable,0.74,0.23,0.8,0.03,0.51
+34,9,maintained,DO,yes,DO-control,The owner maintained that the property was valuable.,The owner maintained that the property,was,valuable,0.74,0.23,0.8,0.03,0.51
+35,9,claimed,SC,no,SC-garden-path,The owner claimed the property was valuable.,The owner claimed the property,was,valuable,0.06,0.69,0.59,0.25,-0.63
+36,9,claimed,SC,yes,SC-control,The owner claimed that the property was valuable.,The owner claimed that the property,was,valuable,0.06,0.69,0.59,0.25,-0.63
+37,10,asserted,DO,no,DO-garden-path,The lawyer asserted the point was irrelevant.,The lawyer asserted the point,was,irrelevant,0.64,0.31,0.94,0.05,0.33
+38,10,asserted,DO,yes,DO-control,The lawyer asserted that the point was irrelevant.,The lawyer asserted that the point,was,irrelevant,0.64,0.31,0.94,0.05,0.33
+39,10,argued,SC,no,SC-garden-path,The lawyer argued the point was irrelevant.,The lawyer argued the point,was,irrelevant,0.11,0.35,0.89,0.54,-0.24
+40,10,argued,SC,yes,SC-control,The lawyer argued that the point was irrelevant.,The lawyer argued that the point,was,irrelevant,0.11,0.35,0.89,0.54,-0.24
+41,11,insured,DO,no,DO-garden-path,The company insured the risk was low.,The company insured the risk,was,low,0.84,0.13,0.85,0.03,0.71
+42,11,insured,DO,yes,DO-control,The company insured that the risk was low.,The company insured that the risk,was,low,0.84,0.13,0.85,0.03,0.71
+43,11,assumed,SC,no,SC-garden-path,The company assumed the risk was low.,The company assumed the risk,was,low,0.09,0.89,0.59,0.02,-0.8
+44,11,assumed,SC,yes,SC-control,The company assumed that the risk was low.,The company assumed that the risk,was,low,0.09,0.89,0.59,0.02,-0.8
+45,12,warned,DO,no,DO-garden-path,The nurse warned the patient was dehydrated.,The nurse warned the patient,was,dehydrated,0.74,0.11,0.83,0.15,0.63
+46,12,warned,DO,yes,DO-control,The nurse warned that the patient was dehydrated.,The nurse warned that the patient,was,dehydrated,0.74,0.11,0.83,0.15,0.63
+47,12,worried,SC,no,SC-garden-path,The nurse worried the patient was dehydrated.,The nurse worried the patient,was,dehydrated,0.01,0.24,0.69,0.75,-0.23
+48,12,worried,SC,yes,SC-control,The nurse worried that the patient was dehydrated.,The nurse worried that the patient,was,dehydrated,0.01,0.24,0.69,0.75,-0.23
+49,13,protested,DO,no,DO-garden-path,The voters protested the election was rigged.,The voters protested the election,was,rigged,0.58,0.11,0.92,0.31,0.47
+50,13,protested,DO,yes,DO-control,The voters protested that the election was rigged.,The voters protested that the election,was,rigged,0.58,0.11,0.92,0.31,0.47
+51,13,decided,SC,no,SC-garden-path,The voters decided the election was rigged.,The voters decided the election,was,rigged,0.01,0.14,0.67,0.85,-0.13
+52,13,decided,SC,yes,SC-control,The voters decided that the election was rigged.,The voters decided that the election,was,rigged,0.01,0.14,0.67,0.85,-0.13
+53,14,wrote,DO,no,DO-garden-path,The witness wrote the truth was painful.,The witness wrote the truth,was,painful,0.87,0.0,1.0,0.13,0.87
+54,14,wrote,DO,yes,DO-control,The witness wrote that the truth was painful.,The witness wrote that the truth,was,painful,0.87,0.0,1.0,0.13,0.87
+55,14,confessed,SC,no,SC-garden-path,The witness confessed the truth was painful.,The witness confessed the truth,was,painful,0.18,0.45,0.71,0.37,-0.27
+56,14,confessed,SC,yes,SC-control,The witness confessed that the truth was painful.,The witness confessed that the truth,was,painful,0.18,0.45,0.71,0.37,-0.27
+57,15,printed,DO,no,DO-garden-path,The newspaper printed the story was fabricated.,The newspaper printed the story,was,fabricated,0.78,0.01,1.0,0.21,0.77
+58,15,printed,DO,yes,DO-control,The newspaper printed that the story was fabricated.,The newspaper printed that the story,was,fabricated,0.78,0.01,1.0,0.21,0.77
+59,15,concluded,SC,no,SC-garden-path,The newspaper concluded the story was fabricated.,The newspaper concluded the story,was,fabricated,0.14,0.8,0.83,0.06,-0.66
+60,15,concluded,SC,yes,SC-control,The newspaper concluded that the story was fabricated.,The newspaper concluded that the story,was,fabricated,0.14,0.8,0.83,0.06,-0.66
+61,16,advocated,DO,no,DO-garden-path,The doctor advocated the treatment was effective.,The doctor advocated the treatment,was,effective,0.79,0.05,1.0,0.16,0.74
+62,16,advocated,DO,yes,DO-control,The doctor advocated that the treatment was effective.,The doctor advocated that the treatment,was,effective,0.79,0.05,1.0,0.16,0.74
+63,16,implied,SC,no,SC-garden-path,The doctor implied the treatment was effective.,The doctor implied the treatment,was,effective,0.06,0.9,0.85,0.04,-0.84
+64,16,implied,SC,yes,SC-control,The doctor implied that the treatment was effective.,The doctor implied that the treatment,was,effective,0.06,0.9,0.85,0.04,-0.84
